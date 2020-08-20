@@ -11,7 +11,7 @@ request
     "method": "register_contract",
     "params": [
         "t0",
-        "C:\dusd.gpc",        # uvm bytes code file
+        "C:\dusd.gpc",        # VM bytes code file
         "DFD",
         "10"                # contract fee
     ]
